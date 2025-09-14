@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NMU Marketplace</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- HEADER / NAV -->
+  <header>
+    <div class="logo">NMU Marketplace</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#listings">Listings</a></li>
+        <li><a href="#post">Post Ad</a></li>
+        <li><a href="#login">Login</a></li>
+        <li><a href="#policy">Policy</a></li>
+      </ul>
+    </nav>
+    <div class="actions">
+      <button id="cartBtn">🛒</button>
+      <button id="themeToggle">🌙</button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Buy & Sell on Campus in Style</h1>
+      <p>The official NMU Marketplace for 2025 – connect, trade, and grow together.</p>
+      <a href="#listings" class="btn">Explore Listings</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://i.pinimg.com/564x/ea/52/fb/ea52fb36c62f.jpg" alt="Marketplace">
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="categories" class="container">
+    <h2>Categories</h2>
+    <div class="categories-grid">
+      <div class="cat-card">📚 Books</div>
+      <div class="cat-card">💻 Electronics</div>
+      <div class="cat-card">👟 Fashion</div>
+      <div class="cat-card">🏠 Rentals</div>
+      <div class="cat-card">🛒 Groceries</div>
+      <div class="cat-card">🎮 Gaming</div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section id="featured" class="container">
+    <h2>Featured Products</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://i.pinimg.com/564x/1d/ea/50/1dea505c45.jpg" alt="Sneakers">
+        <h3>Nike Sneakers</h3>
+        <p>R1200</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/564x/44/3f/43/443f43a8b2.jpg" alt="Laptop">
+        <h3>MacBook Pro</h3>
+        <p>R15,000</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/564x/3c/f0/84/3cf0849c1b.jpg" alt="Bag">
+        <h3>Leather Backpack</h3>
+        <p>R750</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTINGS -->
+  <section id="listings" class="container">
+    <h2>Latest Listings</h2>
+    <input type="text" id="search" placeholder="Search listings...">
+    <div class="cards" id="listingCards">
+      <div class="card">
+        <img src="https://i.pinimg.com/564x/2e/ed/3d/2eed3d3.jpg" alt="Book">
+        <h3>Accounting Textbook</h3>
+        <p>R200</p>
+        <button>View</button>
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/564x/71/c2/29/71c2297.jpg" alt="HP Laptop">
+        <h3>HP Laptop</h3>
+        <p>R4500</p>
+        <button>View</button>
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/564x/09/ce/8a/09ce8a8.jpg" alt="Shoes">
+        <h3>Air Jordans</h3>
+        <p>R2200</p>
+        <button>View</button>
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/564x/91/32/1f/91321f.jpg" alt="Flat">
+        <h3>Summerstrand Flat</h3>
+        <p>R3500 / month</p>
+        <button>View</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- POST AD -->
+  <section id="post" class="container">
+    <h2>Post an Ad</h2>
+    <form id="postForm">
+      <input type="text" placeholder="Item Name" required>
+      <input type="number" placeholder="Price (R)" required>
+      <input type="url" placeholder="Image URL" required>
+      <textarea placeholder="Description" required></textarea>
+      <button type="submit">Post Ad</button>
+    </form>
+    <div id="postMessage"></div>
+  </section>
+
+  <!-- LOGIN / REGISTER -->
+  <section id="login" class="container">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+    <h3>New here?</h3>
+    <form id="registerForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="container">
+    <h2>What Students Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <p>"Best place to find second-hand textbooks!"</p>
+        <span>- Thando, 3rd Year</span>
+      </div>
+      <div class="testimonial">
+        <p>"Sold my sneakers in 2 days. Smooth process."</p>
+        <span>- Aphiwe, 2nd Year</span>
+      </div>
+      <div class="testimonial">
+        <p>"Helped me rent out my flat quickly."</p>
+        <span>- Sibusiso, Alumni</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="container">
+    <h2>Stay Updated</h2>
+    <form id="newsletterForm">
+      <input type="email" placeholder="Your Email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- POLICY -->
+  <section id="policy" class="container">
+    <h2>Terms & Conditions</h2>
+    <p>
+      By using NMU Marketplace, you agree to abide by Nelson Mandela University policies. 
+      Items must be genuine, legal, and described truthfully. Prohibited items include drugs, weapons, and stolen goods. 
+      Sellers are responsible for meeting buyers safely and responsibly. 
+      NMU Marketplace is not liable for transactions made outside the platform.
+    </p>
+    <h2>Privacy Policy</h2>
+    <p>
+      We respect your privacy. Data collected is only used to provide secure and efficient trading. 
+      Your personal data will never be sold to third parties. 
+      Ads posted will display your name and contact details as provided during registration.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 NMU Marketplace | Built for Students | Contact: support@nmu-marketplace.com</p>
+  </footer>
+</body>
+</html>
